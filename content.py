@@ -14,6 +14,7 @@ SITE = {
 
 NAV = [
     {"label": "Services", "href": "index.html#services"},
+    {"label": "Who we serve", "href": "index.html#industries"},
     {"label": "Live demo", "href": "demo.html"},
     {"label": "About", "href": "index.html#about"},
     {"label": "Contact", "href": "contact.html"},
@@ -30,6 +31,62 @@ HERO = {
 
 # The rooms drawn around the atrium in the hero plan.
 PLAN_ROOMS = ["Sales & POS", "Marketing", "Staff & payroll", "Bookkeeping", "Customers", "Reviews"]
+
+# Research-backed numbers shown under the hero. Each has a numbered source in SOURCES.
+STATS = {
+    "title": "Small businesses are drowning in disconnected apps",
+    "items": [
+        {"figure": "10", "text": "different apps the average business uses to run its operations", "source": 1},
+        {"figure": "25 hrs", "text": "a week spent typing data in and reconciling it across those apps", "source": 1},
+        {"figure": "66%", "text": "of restaurant leaders run four or more separate technology systems", "source": 2},
+    ],
+}
+
+INDUSTRIES = {
+    "title": "Who we build for",
+    "lede": ("We focus on owner-run businesses whose numbers are spread across a register, a few apps "
+             "and a spreadsheet. These three are where we see the biggest gap."),
+    "items": [
+        {
+            "name": "Restaurants & cafés",
+            "figure": "42%",
+            "stat": "of restaurant operators say their data is siloed across systems.",
+            "source": 3,
+            "body": ("POS, labor, delivery apps, reviews and inventory in one view, by location and by hour. "
+                     "Our Smart Brew demo is built for exactly this."),
+        },
+        {
+            "name": "Gas stations & convenience stores",
+            "figure": "$1,703",
+            "stat": "a month: the average merchandise shrink per convenience store in 2025.",
+            "source": 4,
+            "body": ("Fuel, inside sales, inventory and shrink side by side, so you can see which items "
+                     "go missing, at which store and on which shifts."),
+        },
+        {
+            "name": "Landscaping & lawn care",
+            "figure": "4–7%",
+            "stat": "is the typical profit margin for landscapers who track jobs only in spreadsheets.",
+            "source": 5,
+            "body": ("Job costing by crew and property: estimated versus actual hours, materials and margin, "
+                     "so you can fix underpriced work before the season is over."),
+        },
+    ],
+    "also": "We also build for auto repair shops, contractors and independent grocers.",
+}
+
+SOURCES = [
+    ("Intuit QuickBooks Business Solutions Survey, 2024",
+     "https://quickbooks.intuit.com/r/enterprise/business-solutions-survey-2024"),
+    ("Restaurant Dive, global survey of 1,200 restaurant leaders",
+     "https://www.restaurantdive.com/spons/when-your-pos-cant-keep-up-the-real-cost-of-disconnected-restaurant-tech/813583/"),
+    ("Nation's Restaurant News 2026 Tech Outlook, via CrunchTime",
+     "https://www.crunchtime.com/blog/2026-nrn-tech-outlook"),
+    ("NACS State of the Industry data, 2025",
+     "https://convenience.org/stay-current/news/2026/may/27/reduce%20back-office-blind-spots%20through-smarter-data-analysis"),
+    ("Aspire 2026 Landscaping Technology Trends Report (510 contractors)",
+     "https://www.youraspire.com/guides/2026-landscaping-tech-trends-report"),
+]
 
 PRODUCTS = [
     {

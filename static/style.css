@@ -111,6 +111,34 @@ p { margin: 0 0 1em; max-width: 66ch; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 @keyframes light { to { opacity: 1; } }
 
+/* ---------- stats band ---------- */
+.stats { background: var(--slate); color: #fff; padding: clamp(2.75rem, 6vw, 4.5rem) 0; }
+.stats h2 { font-size: var(--step-3); max-width: 26ch; }
+.stat-list { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.stat-list li { border-top: 3px solid var(--skylight); padding-top: 1rem; }
+.stat-figure { display: block; font-stretch: 125%; font-weight: 780; font-size: var(--step-5); line-height: 1; color: var(--skylight); margin-bottom: .5rem; }
+.stat-text { color: #d9dfdb; font-size: var(--step-1); line-height: 1.4; }
+sup { font-size: .6em; line-height: 0; margin-left: .15em; }
+sup a { text-decoration: none; }
+.stats sup a { color: var(--skylight); }
+
+/* ---------- industries ---------- */
+.industries { padding: clamp(3.5rem, 7vw, 6rem) 0; }
+.industry-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 2.5rem; }
+.industry { background: var(--paper); border: 1px solid var(--hairline); border-top: 4px solid var(--verdigris); padding: 1.6rem 1.6rem .6rem; }
+.industry h3 { font-size: var(--step-2); }
+.industry-stat { font-weight: 560; }
+.industry-stat .stat-figure { color: var(--verdigris); font-size: var(--step-4); }
+.industry p:last-child { color: var(--slate-2); }
+.industries-also { margin-top: 2rem; color: var(--slate-2); }
+
+/* ---------- sources ---------- */
+.sources { padding: 0 0 clamp(2.5rem, 5vw, 4rem); }
+.sources h2 { font-size: var(--step-0); margin-bottom: .5rem; }
+.sources ol { margin: 0; padding-left: 1.3rem; color: var(--slate-2); font-size: var(--step--1); }
+.sources li { margin-bottom: .25rem; }
+.sources li:target { background: #fff6d8; }
+
 /* ---------- products ---------- */
 .products { background: var(--paper); padding: clamp(3.5rem, 7vw, 6rem) 0; border-top: 1px solid var(--hairline); }
 .product-split { display: grid; grid-template-columns: 1fr 1fr; margin-top: 2.5rem; }
@@ -195,6 +223,7 @@ p { margin: 0 0 1em; max-width: 66ch; }
   .product { padding: 0 0 2.5rem; }
   .product + .product { border-left: 0; border-top: 3px solid var(--slate); padding: 2.5rem 0 0; }
   .question-list { grid-template-columns: 1fr; }
+  .stat-list, .industry-grid { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr 1fr; }
   .footer-inner { grid-template-columns: 1fr; }
 }

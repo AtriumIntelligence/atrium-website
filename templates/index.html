@@ -17,6 +17,17 @@
   </div>
 </section>
 
+<section class="stats" aria-labelledby="stats-title">
+  <div class="wrap">
+    <h2 id="stats-title">{{ STATS.title }}</h2>
+    <ul class="stat-list">
+      {% for st in STATS["items"] %}
+      <li><span class="stat-figure">{{ st.figure }}</span><span class="stat-text">{{ st.text }}<sup><a href="#source-{{ st.source }}">{{ st.source }}</a></sup></span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
 <section class="products" aria-labelledby="products-title">
   <div class="wrap">
     <h2 id="products-title">Two dashboards, built from the same data</h2>
@@ -35,6 +46,23 @@
       {% endfor %}
     </div>
     <p class="products-cta"><a class="btn btn-primary" href="demo.html">Try both in the live demo</a></p>
+  </div>
+</section>
+
+<section class="industries" id="industries" aria-labelledby="industries-title">
+  <div class="wrap">
+    <h2 id="industries-title">{{ INDUSTRIES.title }}</h2>
+    <p class="lede">{{ INDUSTRIES.lede }}</p>
+    <div class="industry-grid">
+      {% for ind in INDUSTRIES["items"] %}
+      <article class="industry">
+        <h3>{{ ind.name }}</h3>
+        <p class="industry-stat"><span class="stat-figure">{{ ind.figure }}</span> {{ ind.stat }}<sup><a href="#source-{{ ind.source }}">{{ ind.source }}</a></sup></p>
+        <p>{{ ind.body }}</p>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="industries-also">{{ INDUSTRIES.also }} <a href="contact.html">Ask about yours.</a></p>
   </div>
 </section>
 
@@ -78,6 +106,15 @@
     <div>
       {% for para in ABOUT.body %}<p>{{ para }}</p>{% endfor %}
     </div>
+  </div>
+</section>
+
+<section class="sources" aria-labelledby="sources-title">
+  <div class="wrap">
+    <h2 id="sources-title">Sources</h2>
+    <ol>
+      {% for name, url in SOURCES %}<li id="source-{{ loop.index }}"><a href="{{ url }}" rel="noopener">{{ name }}</a></li>{% endfor %}
+    </ol>
   </div>
 </section>
 
