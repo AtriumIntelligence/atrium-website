@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>Your numbers, explained once a month.</h1>
+      <p class="lede">Email us one export from the register or bookkeeping software you already use. Within 3 business days you get a one-page report, a short summary of what changed, and an updated dashboard.</p>
+      <p class="actions">
+        <a class="btn btn-primary" href="static/sample-numbers-report.pdf">See a sample report</a>
+        <a class="btn btn-quiet" href="mailto:{{ SITE.email }}?subject=Free%20look%20at%20our%202026%20numbers">Get a free one-page look at your 2026</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="sample" aria-labelledby="sample-title">
+  <div class="wrap">
+    <h2 id="sample-title">This is the whole report</h2>
+    <p class="lede">Smart Brew is a made-up coffee shop, so every number here is invented. Yours would show your own sales. Tap the page to open it full size.</p>
+    <a href="static/sample-numbers-report.pdf"><img src="static/sample-numbers-report.png" width="1275" height="1650" alt="Sample one-page report for Smart Brew Coffee Co.: six key numbers, what went up and down this month, a 12-month sales chart by location, and the top five sellers."></a>
+  </div>
+</section>
+
+<section class="products" aria-labelledby="get-title">
+  <div class="wrap">
+    <h2 id="get-title">What you get every month</h2>
+    <div class="product-split">
+      <article class="product">
+        <p class="product-for">One page, five minutes</p>
+        <h3>The report</h3>
+        <dl>
+          <div><dt>Key numbers</dt><dd>Sales, number of sales or jobs, average sale, and margin and labor cost when you share them, each compared with last month.</dd></div>
+          <div><dt>By location</dt><dd>How each store, route or crew did, side by side.</dd></div>
+          <div><dt>Best sellers</dt><dd>Your top products or services and which way they moved.</dd></div>
+        </dl>
+      </article>
+      <article class="product">
+        <p class="product-for">In plain English</p>
+        <h3>The summary</h3>
+        <dl>
+          <div><dt>Went up</dt><dd>What grew, and by how much.</dd></div>
+          <div><dt>Went down</dt><dd>What slipped, before it becomes a habit.</dd></div>
+          <div><dt>Look at this</dt><dd>One specific thing worth your attention next month.</dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="process" aria-labelledby="how-title">
+  <div class="wrap">
+    <h2 id="how-title">How it works</h2>
+    <ol class="steps">
+      <li><h3>Send</h3><p>In the first few days of the month, export last month&#39;s sales from Square, Clover, Toast, QuickBooks or a spreadsheet and email it to us. We send simple steps for your system.</p></li>
+      <li><h3>We build</h3><p>We clean the numbers, update your dashboard and write your one-page report.</p></li>
+      <li><h3>You read</h3><p>The report and summary land in your inbox within 3 business days.</p></li>
+      <li><h3>Ask</h3><p>Reply with any question about your numbers. That&#39;s included.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="products" aria-labelledby="price-title">
+  <div class="wrap">
+    <h2 id="price-title">Pricing</h2>
+    <div class="product-split">
+      <article class="product">
+        <p class="product-for">For our first 3 businesses</p>
+        <h3>Founding rate: $99 a month</h3>
+        <p>No setup fee. In return, we ask to write a short case study with you (you see it first, and your figures stay private) and for one introduction to another owner.</p>
+      </article>
+      <article class="product">
+        <p class="product-for">After that</p>
+        <h3>$149 a month</h3>
+        <p>Plus a one-time $199 setup fee to build your dashboard. Up to 3 locations. Month to month, cancel anytime.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="services" aria-labelledby="fine-title">
+  <div class="wrap services-grid">
+    <h2 id="fine-title">Good to know</h2>
+    <div class="service-list">
+      <div class="service">
+        <h3>Who it&#39;s for</h3>
+        <p>Owner-run businesses with 1 to 3 locations and no bookkeeper or analyst on staff: landscapers, general stores, gas stations, caf&eacute;s and shops in eastern Connecticut.</p>
+      </div>
+      <div class="service">
+        <h3>What it isn&#39;t</h3>
+        <p>It&#39;s a summary of your own numbers. It isn&#39;t bookkeeping, tax work or financial advice.</p>
+      </div>
+      <div class="service">
+        <h3>Your data</h3>
+        <p>We use your export only to build your report and dashboard. We never sell or share it, and we delete it if you cancel. We don&#39;t need card numbers, bank details or employee personal information.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap closing-inner">
+    <h2>Start with a free look at your 2026.</h2>
+    <p class="actions">
+      <a class="btn btn-light" href="mailto:{{ SITE.email }}?subject=Free%20look%20at%20our%202026%20numbers">Get your free page</a>
+      <a class="btn btn-ghost-light" href="static/sample-numbers-report.pdf">See a sample report</a>
+    </p>
+  </div>
+</section>
+{% endblock %}

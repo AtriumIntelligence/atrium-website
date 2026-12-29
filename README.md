@@ -38,5 +38,5 @@ python build.py --serve      # then open http://localhost:8000
 
 ## Notes
 
-- Pricing is intentionally left off the site for now.
+- Pricing is on the Monthly report page only (`templates/numbers-report.html`).
 - The demo is free-tier Streamlit, so it sleeps after a period with no visitors. The demo page tells visitors how to wake it, and you should open it yourself before a pitch.

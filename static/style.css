@@ -232,3 +232,7 @@ sup a { text-decoration: none; }
   .product dl div { grid-template-columns: 1fr; gap: .2rem; }
   .frame { height: 80vh; }
 }
+
+/* ---------- sample report ---------- */
+.sample { padding: clamp(3rem, 6vw, 5rem) 0; }
+.sample img { display: block; width: 100%; max-width: 760px; height: auto; margin-top: 2rem; background: #fff; border: 1px solid var(--hairline); }

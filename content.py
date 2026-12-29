@@ -15,6 +15,7 @@ SITE = {
 NAV = [
     {"label": "Services", "href": "index.html#services"},
     {"label": "Who we serve", "href": "index.html#industries"},
+    {"label": "Monthly report", "href": "numbers-report.html"},
     {"label": "Live demo", "href": "demo.html"},
     {"label": "About", "href": "index.html#about"},
     {"label": "Contact", "href": "contact.html"},

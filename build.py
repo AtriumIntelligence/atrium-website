@@ -95,7 +95,7 @@ def build() -> None:
     ctx["plan_svg"] = atrium_plan_svg(content.PLAN_ROOMS)
     ctx["year"] = date.today().year
 
-    pages = {"index.html": "Home", "demo.html": "Live demo", "contact.html": "Contact"}
+    pages = {"index.html": "Home", "numbers-report.html": "Monthly numbers report", "demo.html": "Live demo", "contact.html": "Contact"}
     for page, title in pages.items():
         html = env.get_template(page).render(page=page, title=title, **ctx)
         (DIST / page).write_text(html, encoding="utf-8")
