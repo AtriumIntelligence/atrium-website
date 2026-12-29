@@ -17,6 +17,7 @@ NAV = [
     {"label": "Who we serve", "href": "index.html#industries"},
     {"label": "Monthly report", "href": "numbers-report.html"},
     {"label": "Books cleanup", "href": "books-cleanup.html"},
+    {"label": "Assessment check", "href": "assessment-check.html"},
     {"label": "Live demo", "href": "demo.html"},
     {"label": "About", "href": "index.html#about"},
     {"label": "Contact", "href": "contact.html"},
@@ -184,6 +185,28 @@ CONTACT = {
 # Fixed-price offers. Each gets its own page from templates/offer.html.
 # "pay" is the Square payment link. While it is empty the button opens an email instead.
 OFFERS = {
+    "assessment-check.html": {
+        "title": "Property assessment check",
+        "h1": "Is your new assessment in line with similar homes?",
+        "lede": ("Hebron, Columbia, Plainville and Manchester all set new property values in 2026. "
+                 "We compare yours with the most similar homes in your town and send you a two-page report."),
+        "price": "$49", "price_note": "One home. We reply with a Square payment link, and the report comes by email within one business day after payment.",
+        "pay": "", "button": "Order my check", "subject": "Assessment check for my home",
+        "sample": "static/sample-assessment-check.pdf", "sample_label": "See a sample report",
+        "get": ["What the town has on file for your home, to check line by line",
+                "At least 10 similar homes, ranked by the town's own building value per square foot",
+                "Recent recorded sales next to the town's 2026 values, where the town's cards show them",
+                "A plain answer on whether the comparison gives you something to raise",
+                "The steps and the date if you decide to appeal"],
+        "steps": [("Order", "Email us the property address and town."),
+                  ("We compare", "We read the town's public property cards for your home and similar ones."),
+                  ("You decide", "You get the report. Appeals are due by March 22, 2027 in Manchester and by February 20, 2027 in the other towns unless they get an extension. Confirm the date with your assessor.")],
+        "qa": [("Which towns do you cover?", "Hebron, Columbia, Plainville and Manchester. If your town also set new values in 2026, email us and we'll tell you if we can do it before you pay."),
+               ("What if my assessment looks fine?", "The report says so. When we tested similar homes in these four towns, more than half showed no clear case."),
+               ("When do I get my money back?", "If we can't find at least 10 similar homes, you get a full refund."),
+               ("Is this an appraisal?", "No. We report public facts and don't estimate what your home is worth. We are not appraisers or lawyers, and we don't predict the result of an appeal."),
+               ("Can I do this myself for free?", "Yes. The town's property cards are public. You are paying for the hours of searching and the finished comparison.")],
+    },
     "books-cleanup.html": {
         "title": "Year-end books cleanup",
         "h1": "Your 2026 books, sorted and ready for your accountant",
