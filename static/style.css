@@ -177,6 +177,8 @@ sup a { text-decoration: none; }
                     font-size: var(--step-3); color: var(--verdigris); line-height: 1; margin-bottom: .75rem; }
 .steps p { color: var(--slate-2); font-size: .98rem; }
 
+@media (min-width: 901px) { .steps-3 { grid-template-columns: repeat(3, 1fr); } }
+
 /* ---------- about ---------- */
 .about { padding: 0 0 clamp(3.5rem, 7vw, 6rem); }
 .about-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; border-top: 1px solid var(--mortar); padding-top: 3rem; }
@@ -189,6 +191,7 @@ sup a { text-decoration: none; }
 .closing .actions { margin: 0; }
 
 /* ---------- inner pages ---------- */
+.page-books-cleanup h1 { font-size: clamp(2rem, 3.8vw, 3rem); }
 .page-intro { padding: clamp(3rem, 6vw, 5rem) 0 clamp(2rem, 4vw, 3rem); }
 .intro-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
 .try, .contact-card { background: var(--paper); border: 1px solid var(--hairline); border-top: 4px solid var(--skylight);

@@ -16,6 +16,7 @@ NAV = [
     {"label": "Services", "href": "index.html#services"},
     {"label": "Who we serve", "href": "index.html#industries"},
     {"label": "Monthly report", "href": "numbers-report.html"},
+    {"label": "Books cleanup", "href": "books-cleanup.html"},
     {"label": "Live demo", "href": "demo.html"},
     {"label": "About", "href": "index.html#about"},
     {"label": "Contact", "href": "contact.html"},
@@ -178,4 +179,30 @@ CONTACT = {
     "lede": ("Tell us a little about your business and the questions you wish you could answer. "
              "We'll set up a short call and show you what a dashboard could look like for you."),
     "subject": "Dashboard for my business",
+}
+
+# Fixed-price offers. Each gets its own page from templates/offer.html.
+# "pay" is the Square payment link. While it is empty the button opens an email instead.
+OFFERS = {
+    "books-cleanup.html": {
+        "title": "Year-end books cleanup",
+        "h1": "Your 2026 books, sorted and ready for your accountant",
+        "lede": ("Send us the year's bank, card and register exports. You get back one clean workbook, "
+                 "with every transaction sorted and the odd ones listed for you to answer."),
+        "price": "$299", "price_note": "Up to 1,500 transactions and 4 accounts. Ready 2 business days after we have your files. We reply with a private folder for them and a Square payment link.",
+        "pay": "", "button": "Start my cleanup", "subject": "Year-end books cleanup",
+        "sample": "static/sample-cleanup.xlsx", "sample_label": "Download a sample workbook",
+        "get": ["Income and expenses by month, from your real transactions",
+                "Duplicates and card payments caught, so nothing counts twice",
+                "A short list of items only you can explain",
+                "Contractors and others you paid $2,000 or more, for the February 1 forms your accountant handles",
+                "A test that your bank rows tie to the running balance, where the export has one"],
+        "steps": [("Send files", "Email us to start, then download CSV exports from your bank, card and register. We never need your logins."),
+                  ("We sort", "We sort the year and mark anything unclear instead of guessing."),
+                  ("You answer", "Reply to the short list and we send the finished workbook.")],
+        "qa": [("What if I have more transactions?", "We tell you the price before any work starts."),
+               ("What if it isn't right?", "Tell us within 14 days and we fix it. If we can't, you get your money back."),
+               ("Do you file my taxes or 1099s?", "No. We organize the numbers. Your accountant files and gives the tax advice."),
+               ("What happens to my files?", "You drop them in a private folder. Our own code sorts them on our computer, and no AI service receives them. We delete them 30 days after delivery, or sooner if you ask.")],
+    },
 }

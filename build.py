@@ -99,6 +99,10 @@ def build() -> None:
     for page, title in pages.items():
         html = env.get_template(page).render(page=page, title=title, **ctx)
         (DIST / page).write_text(html, encoding="utf-8")
+    for page, offer in content.OFFERS.items():
+        html = env.get_template("offer.html").render(page=page, title=offer["title"], o=offer, **ctx)
+        (DIST / page).write_text(html, encoding="utf-8")
+        pages[page] = offer["title"]
 
     (DIST / "CNAME").write_text(DOMAIN + "\n")     # custom domain for GitHub Pages
     (DIST / ".nojekyll").write_text("")

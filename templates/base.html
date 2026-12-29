@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page == 'index.html' %}{{ SITE.name }}: business dashboards for small businesses{% else %}{{ title }} | {{ SITE.name }}{% endif %}</title>
-  <meta name="description" content="{{ SITE.description }}">
-  <meta property="og:title" content="{{ SITE.name }}">
-  <meta property="og:description" content="{{ SITE.description }}">
+  <meta name="description" content="{{ o.lede if o else SITE.description }}">
+  <meta property="og:title" content="{{ o.h1 if o else SITE.name }}">
+  <meta property="og:description" content="{{ o.lede if o else SITE.description }}">
   <meta property="og:url" content="{{ SITE.url }}/{% if page != 'index.html' %}{{ page }}{% endif %}">
   <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
